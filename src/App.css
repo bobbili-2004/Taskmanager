@@ -1,0 +1,49 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  margin: 0;
+}
+
+nav {
+  background: #333;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.container {
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.auth {
+  max-width: 400px;
+  margin: 100px auto;
+  text-align: center;
+}
+
+input, select {
+  padding: 8px;
+  margin: 5px;
+  width: 100%;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  background: white;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.done span {
+  text-decoration: line-through;
+  color: gray;
+}
